@@ -3,6 +3,11 @@ name: Build macOS app
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'LICENSE'
+      - 'Assets/wechat-sponsor.jpg'
+      - '**/*.md'
   workflow_dispatch:
 
 permissions:
