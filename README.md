@@ -57,3 +57,11 @@ scripts/package-macos-app.sh
 ## 开源协议
 
 本项目采用 [MIT 协议](LICENSE)。
+
+## 赞赏支持
+
+如果本项目对你有帮助，欢迎微信赞赏支持：
+
+<p align="center">
+  <img src="Assets/wechat-sponsor.jpg" alt="微信赞赏码" width="260">
+</p>
